@@ -16,9 +16,6 @@ My contribution to this organization is by being on the executive committee that
 </details> 
 
 
-***
-
-
 ### Grace Hopper Conference Video
 https://www.youtube.com/watch?v=ciyMuBmTeGY
  
