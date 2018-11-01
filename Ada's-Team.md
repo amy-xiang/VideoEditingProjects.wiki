@@ -12,11 +12,13 @@ http://www.adasteam.ca
 ### My Role 
 <details>
 <summary>Vice President-Conference Finance</summary>
+Timeline: JAN 2018-Current
 <br/>
-
+<br/>
 My contribution to this organization is by being on the executive committee that is responsible for putting on these events; specifically, my goal is to raise money to send students to faraway conferences. Although this is my main task, I also help in other areas such as making videos as a tribute to our sponsors. 
-<br/>
-FROM JAN 2018-Current
+
+
+
 </details> 
 
 
