@@ -1,3 +1,4 @@
-Welcome to the Video Editing Projects Wiki!
-<br/>
-All links to the videos can be found in the sidebar along with that volunteer opportunities they are affiliated with.
+# Welcome to the Video Editing Projects Wiki!
+
+
+_All links to the videos can be found in the sidebar along with what volunteer opportunities they are affiliated with._
